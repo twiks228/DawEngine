@@ -186,27 +186,11 @@ No prebuilt binaries, no license server, no telemetry, no AI components.
 ---
 
 ## Screenshots & Layout
+<img width="1429" height="919" alt="{69F52EA7-FEE7-49E9-A9B0-127F64C77E5C}" src="https://github.com/user-attachments/assets/16d4a7f6-9a82-4491-90ea-503aa5e0aecb" />
 
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│ Toolbar: |<  PLAY  LOOP  BPM  BAR 001:1.1  Snap  Zoom  +WAV  SAVE  EXPORT│
-├──────────────┬────────────────────────────────────────────┬──────────────┤
-│              │                                            │              │
-│  PROJECT     │           ARRANGEMENT PLAYLIST             │  3-BAND EQ   │
-│  PATTERNS    │  ┌──────────────────────────────────────┐  │  ├─curve     │
-│  + Dup Del   │  │ Track 1  ▓▓▓▓▓▓░░░░▓▓▓▓▓▓░░░░         │  │  SATURATOR   │
-│              │  │ Track 2    ▓▓▓▓▓▓▓▓▓▓▓▓░░░            │  │  ECHO        │
-│  SAMPLES     │  │ Track 3      ▓▓▓▓░░▓▓▓▓░░             │  │  REVERB      │
-│  STEMS       │  └──────────────────────────────────────┘  │  LIMITER     │
-│              │                                            │  INSERT FX   │
-│  PLUGINS     │                                            │  [+ Load .DLL]│
-│  Rescan      │                                            │  SLOT 1      │
-│              │                                            │  SLOT 2      │
-├──────────────┴────────────────────────────────────────────┴──────────────┤
-│ [MIXER CONSOLE]  [PIANO ROLL]  [STEP RACK]                               │
-│  ▮▮▮    ▮▮     ▮▮     ▮▮    MASTER                                       │
-│  ▮▮▮    ▮▮     ▮▮     ▮▮    ▮▮                                           │
-└──────────────────────────────────────────────────────────────────────────┘
+<img width="905" height="320" alt="{09474201-5CE9-4799-A90C-E98F1B2876FF}" src="https://github.com/user-attachments/assets/484730e0-9317-4332-8c86-5a0ad6a2e9ff" />
+
+
 ```
 
 ---
