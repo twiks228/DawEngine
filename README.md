@@ -192,7 +192,7 @@ No prebuilt binaries, no license server, no telemetry, no AI components.
 
 
 ```
-
+```
 ---
 
 ## Tech Stack
