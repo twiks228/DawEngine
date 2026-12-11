@@ -1,0 +1,59 @@
+# ---- Build output ----
+build/
+out/
+out/build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vcxproj.assembly
+*.suo
+*.user
+*.userosscache
+*.sdf
+
+# ---- Binaries ----
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# ---- IDE / OS ----
+.vs/
+.vscode/
+.idea/
+*.ipch
+*.cache
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- Runtime / user data ----
+*.dawproj
+*.wav
+!libs/**/*.wav
+plugins/*.dll
+!plugins/.gitkeep
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.bak
+
+# ---- CMake presets (если не нужны в репо) ----
+CMakeUserPresets.json
